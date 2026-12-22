@@ -63,7 +63,8 @@ Przed zmianami klient robi też kopię zapisu:
 ## Podziękowania
 
 - [thprac](https://github.com/touhouworldcup/thprac) (MIT) za opisanie wielu adresów w pamięci gry
-- [Nepley](https://github.com/Nepley) za światy do Touhou 6, 7, 8 i 10, które były inspiracją
+- [Nepley](https://github.com/Nepley) za światy do Touhou 6, 7, 8 i 10, które były inspiracją dla rozgrywki i opcji DeathLinka.
+  Żaden kod nie został z nich skopiowany
 - Zespół [Archipelago](https://github.com/ArchipelagoMW/Archipelago)
 
 Touhou Project należy do Team Shanghai Alice (ZUN). To projekt fanowski, niezwiązany z autorem gry.
