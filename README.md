@@ -65,7 +65,8 @@ Before changing anything, the client also copies your save to
 ## Credits
 
 - [thprac](https://github.com/touhouworldcup/thprac) (MIT) for documenting many of the memory addresses
-- [Nepley](https://github.com/Nepley) for the Touhou 6, 7, 8 and 10 worlds that inspired this one
+- [Nepley](https://github.com/Nepley) for the Touhou 6, 7, 8 and 10 worlds, which inspired the gameplay and the DeathLink options.
+  No code was copied from them
 - The [Archipelago](https://github.com/ArchipelagoMW/Archipelago) team
 
 Touhou Project belongs to Team Shanghai Alice (ZUN). This is a fan project, not affiliated with or endorsed by them.
