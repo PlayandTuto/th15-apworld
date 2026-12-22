@@ -1,0 +1,27 @@
+name: Player1
+description: Touhou 15
+game: Touhou 15
+requires:
+  version: 0.6.4
+
+Touhou 15:
+  # Practice difficulty: easy, normal, hard, lunatic or random
+  difficulty: normal
+  # true = every higher difficulty is open too and counts for the same checks
+  higher_difficulties: false
+  # Extra Stage as an item, with two more checks for each character
+  extra_stage: true
+  # junko = Stage 6, hecatia = Extra Stage, both = both of them
+  goal: junko
+  # how many characters must clear the goal (1-4)
+  goal_characters: 1
+  # reimu, marisa, sanae, reisen or random
+  starting_character: random
+  # stages open from the start (2-5)
+  starting_stages: 2
+  # spare lives at the start (0-8)
+  starting_lives: 2
+  # true = you die together with everyone else who has DeathLink on
+  death_link: false
+  # send only every Nth of your deaths (0-10): 0 or 1 = all, 3 = every third
+  death_link_amnesty: 0
