@@ -1,5 +1,5 @@
 """Shared names, ids and numbers. No Archipelago imports, so it can be tested alone."""
-GAME = "Touhou 15"
+GAME = "Touhou Kanjuden ~ Legacy of Lunatic Kingdom"
 BASE_ID = 1500000
 
 CHARACTERS = ["Reimu", "Marisa", "Sanae", "Reisen"]  # order used by the game

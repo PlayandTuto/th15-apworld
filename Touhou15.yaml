@@ -1,10 +1,10 @@
 name: Player1
 description: Touhou 15
-game: Touhou 15
+game: Touhou Kanjuden ~ Legacy of Lunatic Kingdom
 requires:
   version: 0.6.4
 
-Touhou 15:
+Touhou Kanjuden ~ Legacy of Lunatic Kingdom:
   # Practice difficulty: easy, normal, hard, lunatic or random
   difficulty: normal
   # true = every higher difficulty is open too and counts for the same checks
