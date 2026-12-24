@@ -5,8 +5,8 @@
 Nieoficjalny świat i klient [Archipelago](https://archipelago.gg) do gry
 **Touhou Kanjuden ~ Legacy of Lunatic Kingdom** (Touhou 15).
 
-> **Beta.** Sprawdzone w prawdziwej grze: odblokowania, startowe zasoby, etapy 1 i 2, dotarcie do Hecatii,
-> multiplayer i DeathLink. Ukończenie etapów 3-6 i Extra Stage było testowane tylko w emulatorze.
+> **Beta.** Sprawdzone w prawdziwej grze: odblokowania, startowe zasoby, etapy od 1 do 4, dotarcie do Hecatii,
+> multiplayer i DeathLink. Ukończenie etapów 5, 6 i Extra Stage było testowane tylko w emulatorze.
 > [Zgłoś](../../issues), co działa, a co nie.
 
 ## Co jest losowane
@@ -52,6 +52,7 @@ Przed zmianami klient robi też kopię zapisu:
 
 ## Znane ograniczenia
 
+- Postęp celu jest zapisany na Twoim komputerze, więc kończ grę na tym samym, na którym ją zacząłeś.
 - Tryb Pointdevice i zwykła gra nie wysyłają checków.
 - Życia, bomby i power dostane w trakcie gry mogą pojawić się na ekranie dopiero po następnej zmianie.
 - Jeśli inne narzędzie zmienia te same miejsca w kodzie gry, klient to wykryje i nie wystartuje.

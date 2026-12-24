@@ -5,8 +5,8 @@
 An unofficial [Archipelago](https://archipelago.gg) world and client for
 **Touhou Kanjuden ~ Legacy of Lunatic Kingdom** (Touhou 15).
 
-> **Beta.** Tested in real games: unlocks, starting resources, Stages 1 and 2, reaching Hecatia,
-> multiplayer and DeathLink. Clearing Stages 3-6 and the Extra Stage has only been tested in an emulator.
+> **Beta.** Tested in real games: unlocks, starting resources, Stages 1 to 4, reaching Hecatia,
+> multiplayer and DeathLink. Clearing Stages 5, 6 and the Extra Stage has only been tested in an emulator.
 > Please [report](../../issues) what works and what does not.
 
 ## What is randomized
@@ -54,6 +54,7 @@ Before changing anything, the client also copies your save to
 
 ## Known limits
 
+- Progress towards your goal is stored on your computer, so finish a room on the same one you started it on.
 - Pointdevice Mode and normal games do not send checks.
 - Lives, bombs or power received during play may show on screen only after their next change.
 - Tools that change the same parts of the game's code are detected, and the client then refuses to start.

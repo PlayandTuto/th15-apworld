@@ -155,7 +155,9 @@ class Context(CommonContext):
         return self.characters() if self.count(D.EXTRA_ITEM) else []
 
     def beaten(self, stage):
-        done = self.checked_locations | self.locations_checked
+        # Only clears seen in the game. The server also marks locations as checked when
+        # another player collects their items or an admin sends them, and that is not a win.
+        done = self.saved.get(self.cleared_key(), [])
         return [n for c, n in enumerate(D.CHARACTERS) if D.LOCATION_IDS[D.clear_name(c, stage)] in done]
 
     # --- small state file ---
@@ -173,6 +175,16 @@ class Context(CommonContext):
 
     def amnesty(self):
         return self.saved.get(self.amnesty_key(), self.slot_data.get("death_link_amnesty", 0))
+
+    def cleared_key(self):
+        return f"cleared/{self.server_seed_name}/{self.team}/{self.slot}"
+
+    def record_clears(self, cleared):
+        done = self.saved.setdefault(self.cleared_key(), [])
+        new = [i for i in (D.LOCATION_IDS[D.clear_name(c, s)] for c, s in cleared) if i not in done]
+        if new:
+            done += new
+            self.save()
 
     def used_key(self):
         return f"used/{self.server_seed_name}/{self.team}/{self.slot}"
@@ -251,6 +263,7 @@ class Context(CommonContext):
         cleared = g.sync_table(practice)
         if self.slot_data.get("extra_stage"):
             cleared += [(c, D.EXTRA) for c in g.sync_extra(extra)]
+        self.record_clears(cleared)
         found = [name(c, s) for c, s in cleared for name in (D.reach_name, D.clear_name)]
         if found:
             self.hold = True

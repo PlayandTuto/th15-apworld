@@ -9,4 +9,4 @@ First public beta of Touhou 15 (Legacy of Lunatic Kingdom) for Archipelago.
 
 Needs Windows, Archipelago 0.6.4+ and your own Touhou 15 v1.00b. See the README for setup.
 
-**Not yet confirmed in a real game:** clearing Stages 3-6 and the Extra Stage. Reports are welcome.
+**Not yet confirmed in a real game:** clearing Stages 5, 6 and the Extra Stage. Reports are welcome.
